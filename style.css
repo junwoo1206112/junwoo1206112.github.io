@@ -239,6 +239,16 @@ nav {
     flex-direction: column;
 }
 
+.project-card.has-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card.has-links > a {
+    min-height: 0;
+    flex: 1;
+}
+
 .project-card h3 {
     margin: 1.25rem 0 0.75rem;
     font-size: 1.28rem;
@@ -248,6 +258,29 @@ nav {
 .project-card p {
     color: var(--muted);
     flex: 1;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0 1.25rem 1.25rem;
+}
+
+.project-links a {
+    min-height: 0;
+    display: inline-flex;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.project-links a:hover {
+    border-color: var(--primary);
+    background: var(--surface-soft);
 }
 
 .project-topline {
