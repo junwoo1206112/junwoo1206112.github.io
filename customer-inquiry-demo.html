@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>고객 문의 AI 에이전트 시연 | 김준우 포트폴리오</title>
+  <meta name="description" content="합성 문의와 고정 fixture 모델로 승인·HOLD·로컬 샌드박스 흐름을 보여주는 고객 문의 AI 에이전트 시연 영상입니다.">
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #182b43; background: #f5f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: #fff; border-bottom: 1px solid #dce4ee; padding: 1rem max(1rem, calc((100vw - 960px) / 2)); }
+    header a { color: #1746b3; text-decoration: none; font-weight: 700; }
+    main { max-width: 960px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+    .eyebrow { color: #2458b9; font-weight: 700; font-size: .85rem; letter-spacing: .08em; }
+    h1 { margin: .5rem 0 1rem; font-size: clamp(1.5rem, 4vw, 2.4rem); }
+    p { line-height: 1.7; }
+    .notice { background: #eaf1ff; border-left: 4px solid #2458b9; padding: .75rem 1rem; margin: 1.25rem 0; }
+    video { display: block; width: 100%; height: auto; background: #111; border-radius: 10px; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin-top: 1.5rem; }
+    .links a { color: #1746b3; }
+  </style>
+</head>
+<body>
+  <header><a href="portfolio.html">← 프로젝트 목록</a></header>
+  <main>
+    <p class="eyebrow">LOCAL FIXTURE DEMO · 57.6초</p>
+    <h1>근거 검증형 고객 문의 AI 에이전트 시연</h1>
+    <p class="notice">개인정보 없는 합성 문의와 고정 fixture 모델로 서버 게이트, 사람 승인, 로컬 샌드박스 티켓 생성, HOLD 차단을 보여줍니다. 실제 Ollama 모델의 품질 평가나 공개 실행 서버 시연이 아닙니다.</p>
+    <video controls playsinline preload="metadata" aria-label="고객 문의 AI 에이전트 fixture 시연 영상">
+      <source src="https://raw.githubusercontent.com/junwoo1206112/customer-inquiry-agent/main/docs/media/r3-demo.webm" type="video/webm">
+      브라우저가 WebM 영상을 지원하지 않습니다.
+    </video>
+    <p>영상의 fixture 계약 결과와 실제 로컬 모델 결과는 서로 다른 평가입니다. 최신 P7 별도 합성 holdout의 기대 티켓 실행은 1/16이며 실제 고객 성과를 뜻하지 않습니다.</p>
+    <nav class="links" aria-label="프로젝트 근거 링크">
+      <a href="https://github.com/junwoo1206112/customer-inquiry-agent">프로젝트 저장소</a>
+      <a href="https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/p7-model-wait-evaluation.md">최신 실제 모델 평가</a>
+      <a href="https://raw.githubusercontent.com/junwoo1206112/customer-inquiry-agent/main/docs/media/r3-demo.webm">원본 WebM 파일</a>
+    </nav>
+  </main>
+</body>
+</html>
