@@ -168,7 +168,7 @@ const webProjects = [
         category: 'Local AI Agent',
         accent: 'teal',
         links: [
-            { label: '시연 영상', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/docs/media/r3-demo.webm' },
+            { label: '시연 영상', url: 'https://junwoo1206112.github.io/customer-inquiry-demo.html' },
             { label: '최신 모델 평가', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/p7-model-wait-evaluation.md' },
             { label: 'Docker 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r1-compose-runtime.md' },
             { label: '원격 CI 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r2-remote-ci.md' },
