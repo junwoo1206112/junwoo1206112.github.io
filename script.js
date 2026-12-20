@@ -162,14 +162,14 @@ const webProjects = [
     {
         title: '근거 검증형 고객 문의 AI 에이전트',
         repo: 'customer-inquiry-agent',
-        summary: '자체 작성 합성 문의의 로컬 MVP. 고정 fixture 계약 평가 22/22, 별도 실제 모델 holdout의 기대 티켓 실행 5/16. loopback 샌드박스와 Docker·CI 검증.',
-        detail: '로컬 qwen2.5:3b가 한국어 합성 문의의 답변을 제안하고, 서버가 질문·인용·정책 충돌을 검사한 뒤 사람 승인 시에만 loopback 샌드박스 티켓을 생성합니다. 고정 fixture 계약·안전 평가 22/22 및 차단 13/13은 실제 모델 품질 점수가 아닙니다. 별도 실제 모델 holdout 20건의 기대 티켓 실행은 5/16(2026-12-15, 안전 보강 전 코드)이었고 실제 고객 성과는 검증하지 않았습니다. Docker Compose fixture 런타임과 GitHub Actions의 모델 없는 테스트·OpenSpec 검증을 확인했습니다.',
+        summary: '합성 문의 로컬 MVP. fixture 계약 22/22(모델 품질 아님), 최신 별도 합성 holdout의 기대 티켓 1/16. 사람 승인·loopback 샌드박스.',
+        detail: '고정 fixture 영상은 서버 게이트·사람 승인·로컬 샌드박스 흐름을 시연합니다. fixture 계약 22/22·차단 13/13은 실제 모델 품질 점수가 아닙니다. 로컬 qwen2.5:3b의 과거 5/16(2026-12-15, 안전 보강 전)과 최신 P7 1/16은 서로 다른 합성 holdout·코드의 결과여서 성능 추세가 아닙니다. 실제 고객 성과는 검증하지 않았고 공개 실행 서버도 없습니다. Docker fixture 런타임과 모델 없는 CI를 별도로 확인했습니다.',
         tags: ['Python', 'FastAPI', 'Ollama', '합성 자료', '사람 승인'],
         category: 'Local AI Agent',
         accent: 'teal',
         links: [
             { label: '시연 영상', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/docs/media/r3-demo.webm' },
-            { label: '실제 모델 평가', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/runs/20261215T145000Z_local_model_holdout_final/report.md' },
+            { label: '최신 모델 평가', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/p7-model-wait-evaluation.md' },
             { label: 'Docker 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r1-compose-runtime.md' },
             { label: '원격 CI 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r2-remote-ci.md' },
         ],
