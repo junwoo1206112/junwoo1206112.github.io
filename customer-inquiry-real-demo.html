@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>실제 로컬 모델 고객 문의 AI 시연 | 김준우 포트폴리오</title>
+  <meta name="description" content="실제 로컬 Ollama qwen2.5:3b 모델의 제안 생성, 근거 검토, 사람 승인, 실제 샌드박스 티켓 생성·조회까지 보여주는 시연 영상입니다.">
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #182b43; background: #f5f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: #fff; border-bottom: 1px solid #dce4ee; padding: 1rem max(1rem, calc((100vw - 960px) / 2)); }
+    header a { color: #1746b3; text-decoration: none; font-weight: 700; }
+    main { max-width: 960px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+    .eyebrow { color: #2458b9; font-weight: 700; font-size: .85rem; letter-spacing: .08em; }
+    h1 { margin: .5rem 0 1rem; font-size: clamp(1.5rem, 4vw, 2.4rem); }
+    p { line-height: 1.7; }
+    .notice { background: #eaf1ff; border-left: 4px solid #2458b9; padding: .75rem 1rem; margin: 1.25rem 0; }
+    video { display: block; width: 100%; height: auto; background: #111; border-radius: 10px; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin-top: 1.5rem; }
+    .links a { color: #1746b3; }
+  </style>
+</head>
+<body>
+  <header><a href="portfolio.html">← 프로젝트 목록</a></header>
+  <main>
+    <p class="eyebrow">REAL LOCAL MODEL DEMO · 80.7초</p>
+    <h1>실제 로컬 모델 고객 문의 AI 에이전트 시연</h1>
+    <p class="notice">개인정보 없는 합성 문의를 <strong>실제 로컬 Ollama qwen2.5:3b 모델</strong>이 제안하고, 서버 게이트가 인용·정책을 검증하며, 사람 승인 뒤 <strong>실제 loopback 샌드박스 HTTP</strong>로 티켓을 생성·조회합니다. 외부 LLM API·공개 실행 서버가 아니며 실제 고객 운영 시연이 아닙니다.</p>
+    <video controls playsinline preload="metadata" aria-label="실제 로컬 모델 고객 문의 AI 에이전트 시연 영상">
+      <source src="https://raw.githubusercontent.com/junwoo1206112/customer-inquiry-agent/main/docs/media/p18-real-demo.webm" type="video/webm">
+      브라우저가 WebM 영상을 지원하지 않습니다.
+    </video>
+    <p>흐름: 문의 등록 → 실제 모델 제안 생성(수 초 대기) → 승인 전 실행 차단(HTTP 409) → 근거·인용 검토 → 검토자 승인 → 실제 샌드박스 티켓 POST·GET(live) → 상충 정책 HOLD → HOLD 승인 차단(HTTP 409). 모든 수치는 합성 문의·로컬 실행의 결과입니다.</p>
+    <nav class="links" aria-label="프로젝트 근거 링크">
+      <a href="https://github.com/junwoo1206112/customer-inquiry-agent">프로젝트 저장소</a>
+      <a href="https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/p141-combined-evaluation.md">P14.1 결합 holdout 평가</a>
+      <a href="https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/docs/KNOWN_LIMITS.md">알려진 한계</a>
+      <a href="https://raw.githubusercontent.com/junwoo1206112/customer-inquiry-agent/main/docs/media/p18-real-demo.webm">원본 WebM 파일</a>
+    </nav>
+  </main>
+</body>
+</html>

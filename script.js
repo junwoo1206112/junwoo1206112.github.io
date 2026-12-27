@@ -162,16 +162,16 @@ const webProjects = [
     {
         title: '근거 검증형 고객 문의 AI 에이전트',
         repo: 'customer-inquiry-agent',
-        summary: '합성 문의 로컬 MVP. 서버 소유 제한 근거 계약·컴포넌트 수리가 기본 활성. 계약 밖 질문은 결정론 HOLD로 사람 검토, 계약 내는 인용 기반 답변+티켓.',
-        detail: '고정 fixture 영상은 서버 게이트·사람 승인·로컬 샌드박스 흐름을 시연합니다. 제한 근거 계약(P12 라인)은 소유자가 2026-12-27 승인한 5개 질문 유형만 답변을 허용하고 나머지는 모델·검색과 무관하게 OUT_OF_EVIDENCE_CONTRACT HOLD로 사람 검토를 요청합니다(기본 활성, 되돌림 가능). 실패한 질문 컴포넌트의 1회 유계 수리 재시도(P14 라인)도 기본 활성이며 최종 제안은 전체 게이트를 다시 통과해야 저장됩니다. 두 메커니즘 모두 잠긴 합성 holdout 짝 평가의 기계 관문을 통과했습니다. fixture 계약 22/22·차단 13/13은 실제 모델 품질 점수가 아닙니다. 실제 고객 성과는 검증하지 않았고 공개 실행 서버도 없습니다. Docker fixture 런타임과 모델 없는 CI를 별도로 확인했습니다.',
+        summary: '합성 문의 로컬 MVP. 실제 로컬 Ollama 모델 제안 → 서버 근거 게이트 → 사람 승인 → 실제 샌드박스 HTTP 티켓. 검토된 5개 질문 유형만 답변 허용.',
+        detail: '실제 로컬 Ollama(qwen2.5:3b)가 제안을 생성하고 서버 게이트가 인용 원문·적용 조건·정책 상충·티켓 인자를 결정론 검증한 뒤 사람 승인으로만 실제 loopback 샌드박스 HTTP에 티켓을 만듭니다. 소유자가 승인한 5개 질문 유형(배송 상태·기간·비밀번호·환불 2종)만 답변을 허용하며 그 밖은 모델·검색과 무관하게 OUT_OF_EVIDENCE_CONTRACT HOLD로 사람 검토를 요청합니다. 실패한 컴포넌트의 1회 유계 수리 재시도(기본 on)도 전체 게이트를 다시 통과해야 저장됩니다. 최신 잠긴 holdout 짝 반복에서 계약 밖 질문 7/7의 결정론 사유·계약 내 성공 무손실을 통과했고, 모델 JSON 실패 4/8 중 수리로 1건 완결 회복·3건이 게이트가 안전 차단했습니다(실패를 숨기지 않습니다). fixture 계약 22/22·차단 13/13은 고정 fixture 모델의 계약 점수이며 실제 모델 품질이 아닙니다. 실제 고객 성과·공개 실행 서버·외부 LLM API 검증은 범위 밖이며 합성 소표본의 결과입니다.',
         tags: ['Python', 'FastAPI', 'Ollama', '합성 자료', '사람 승인'],
         category: 'Local AI Agent',
         accent: 'teal',
         links: [
-            { label: '시연 영상', url: 'https://junwoo1206112.github.io/customer-inquiry-demo.html' },
+            { label: '실제 모델 시연 (80.7초)', url: 'https://junwoo1206112.github.io/customer-inquiry-real-demo.html' },
+            { label: 'fixture 시연 (57.6초)', url: 'https://junwoo1206112.github.io/customer-inquiry-demo.html' },
             { label: 'P14.1 holdout 평가', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/p141-combined-evaluation.md' },
-            { label: 'Docker 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r1-compose-runtime.md' },
-            { label: '원격 CI 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r2-remote-ci.md' },
+            { label: '알려진 한계', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/docs/KNOWN_LIMITS.md' },
         ],
     },
     {
