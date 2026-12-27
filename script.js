@@ -162,14 +162,14 @@ const webProjects = [
     {
         title: '근거 검증형 고객 문의 AI 에이전트',
         repo: 'customer-inquiry-agent',
-        summary: '합성 문의 로컬 MVP. fixture 계약 22/22(모델 품질 아님), 최신 별도 합성 holdout의 기대 티켓 1/16. 사람 승인·loopback 샌드박스.',
-        detail: '고정 fixture 영상은 서버 게이트·사람 승인·로컬 샌드박스 흐름을 시연합니다. fixture 계약 22/22·차단 13/13은 실제 모델 품질 점수가 아닙니다. 로컬 qwen2.5:3b의 과거 5/16(2026-12-15, 안전 보강 전)과 최신 P7 1/16은 서로 다른 합성 holdout·코드의 결과여서 성능 추세가 아닙니다. 실제 고객 성과는 검증하지 않았고 공개 실행 서버도 없습니다. Docker fixture 런타임과 모델 없는 CI를 별도로 확인했습니다.',
+        summary: '합성 문의 로컬 MVP. P12.1 잠긴 holdout 짝 반복에서 계약 밖 사유 7/7·성공 무손실 통과, 모델 JSON 실패 6/8로 기본 off 유지. 사람 승인·loopback 샌드박스.',
+        detail: '고정 fixture 영상은 서버 게이트·사람 승인·로컬 샌드박스 흐름을 시연합니다. 제한 근거 계약(P12 라인, 기본 off)은 새 합성 holdout 8건 짝 반복 2회에서 계약 밖 질문 7/7의 결정론 HOLD 사유와 계약 내 지원 성공 무손실을 기계 관문으로 통과했지만, 모델의 JSON 출력 실패 6/8과 정책 미결정·소표본 때문에 기본값은 off입니다. fixture 계약 22/22·차단 13/13은 실제 모델 품질 점수가 아닙니다. 실제 고객 성과는 검증하지 않았고 공개 실행 서버도 없습니다. Docker fixture 런타임과 모델 없는 CI를 별도로 확인했습니다.',
         tags: ['Python', 'FastAPI', 'Ollama', '합성 자료', '사람 승인'],
         category: 'Local AI Agent',
         accent: 'teal',
         links: [
             { label: '시연 영상', url: 'https://junwoo1206112.github.io/customer-inquiry-demo.html' },
-            { label: '최신 모델 평가', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/p7-model-wait-evaluation.md' },
+            { label: 'P12.1 holdout 평가', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/p121-holdout-evaluation.md' },
             { label: 'Docker 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r1-compose-runtime.md' },
             { label: '원격 CI 증거', url: 'https://github.com/junwoo1206112/customer-inquiry-agent/blob/main/evidence/r2-remote-ci.md' },
         ],
